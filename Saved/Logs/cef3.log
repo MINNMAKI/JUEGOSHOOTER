@@ -1,5 +1,17 @@
-[24672:11600:1208/153114.197:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[24672:2384:1208/153114.705:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[24672:11600:1208/153114.860:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[19604:17260:1208/153124.263:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8A6FA1F3D2F9FD2B877D61CC5009C819 will be ignored
-[24672:11600:1208/164807.572:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[23072:6732:1208/165258.709:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[23072:15268:1208/165258.749:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[23072:6732:1208/165258.764:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[22292:7528:1208/165300.797:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-6EED7658B62DD13D07E28AE81D7DD1F3 will be ignored
+[10616:11600:1208/165411.161:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-F5F54C3E218A8479CB210E2475CBA9AC will be ignored
+[23072:26076:1208/165442.668:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
+[23072:6732:1208/165442.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
+[23072:6732:1208/165442.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
+[23072:6732:1208/165442.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
+[23072:6732:1208/165442.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
+[23072:6732:1208/165442.727:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
+[23072:6732:1208/165442.727:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
+[23072:6732:1208/165442.727:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
+[23072:6732:1208/165442.727:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
+[23072:6732:1208/165443.509:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[23072:6732:1208/165443.509:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[23072:6732:1208/170319.505:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

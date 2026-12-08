@@ -1,2 +1,3 @@
-2026/12/08-15:31:14.874 950 Creating DB C:\Users\ALUMNO-10\Documents\Unreal Projects\JUEGOSHOOTER\Saved\webcache_6613\Default\Sync Data\LevelDB since it was missing.
-2026/12/08-15:31:14.894 950 Reusing MANIFEST C:\Users\ALUMNO-10\Documents\Unreal Projects\JUEGOSHOOTER\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/12/08-16:52:58.767 1460 Reusing MANIFEST C:\Users\ALUMNO-10\Documents\Unreal Projects\JUEGOSHOOTER\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/12/08-16:52:58.769 1460 Recovering log #3
+2026/12/08-16:52:58.769 1460 Reusing old log C:\Users\ALUMNO-10\Documents\Unreal Projects\JUEGOSHOOTER\Saved\webcache_6613\Default\Sync Data\LevelDB/000003.log 
